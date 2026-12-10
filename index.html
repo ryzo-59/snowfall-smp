@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#090a0d;--panel:#111319;--panel2:#171a21;--gold:#d8b568;--gold2:#f0d99c;--text:#f6f3eb;--muted:#a5a5a1;--line:rgba(216,181,104,.28);--width:1160px}
+    :root{--bg:#090a0d;--panel:#111319;--panel2:#171a21;--gold:#69c9ff;--gold2:#b9e8ff;--text:#f6f3eb;--muted:#a5a5a1;--line:rgba(105,201,255,.28);--width:1160px}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;scroll-padding-top:90px}
     body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
@@ -27,7 +27,7 @@
     .nav-cta{padding:11px 16px;border:1px solid var(--gold);border-radius:7px;color:var(--gold2)!important}
     .menu-toggle{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 11px;border-radius:6px}
     .hero{min-height:730px;padding:145px 0 90px;display:flex;align-items:center;position:relative;overflow:hidden}
-    .hero:before{content:"";position:absolute;width:700px;height:700px;right:-170px;top:20px;background:radial-gradient(circle,rgba(216,181,104,.12),transparent 68%);pointer-events:none}
+    .hero:before{content:"";position:absolute;width:700px;height:700px;right:-170px;top:20px;background:radial-gradient(circle,rgba(105,201,255,.12),transparent 68%);pointer-events:none}
     .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;position:relative}
     .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:22px}
     .eyebrow:before{content:"";width:22px;height:1px;background:var(--gold)}
@@ -37,22 +37,22 @@
     .hero-actions,.contact-actions{display:flex;gap:12px;flex-wrap:wrap}
     .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 19px;border-radius:7px;font-size:11px;font-weight:900;letter-spacing:.5px;transition:transform .25s,border-color .25s,background .25s}
     .btn:hover{transform:translateY(-3px)}
-    .btn-primary{background:var(--gold2);color:#17130a;border:1px solid var(--gold2)}
+    .btn-primary{background:var(--gold2);color:#07131b;border:1px solid var(--gold2)}
     .btn-secondary{border:1px solid var(--line);background:var(--panel);color:var(--text)}
     .hero-meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:var(--muted);font-size:9px;letter-spacing:1.4px}
     .hero-meta b{color:var(--gold2)}
     .hero-art{height:450px;position:relative;display:grid;place-items:center}
-    .art-ring{position:absolute;width:360px;height:360px;border:1px solid rgba(216,181,104,.35);border-radius:50%;animation:ring 7s ease-in-out infinite}
-    .art-ring:before,.art-ring:after{content:"";position:absolute;border:1px solid rgba(216,181,104,.15);border-radius:50%;inset:22px}
+    .art-ring{position:absolute;width:360px;height:360px;border:1px solid rgba(105,201,255,.35);border-radius:50%;animation:ring 7s ease-in-out infinite}
+    .art-ring:before,.art-ring:after{content:"";position:absolute;border:1px solid rgba(105,201,255,.15);border-radius:50%;inset:22px}
     .art-ring:after{inset:48px}
     .skin-card{width:265px;height:350px;border:1px solid var(--gold);border-radius:18px;background:linear-gradient(145deg,#22242a,#101116);box-shadow:0 25px 80px #0009;display:grid;place-items:center;position:relative;overflow:hidden;animation:float 5s ease-in-out infinite}
-    .skin-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(240,217,156,.22);border-radius:12px;pointer-events:none}
+    .skin-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(185,232,255,.22);border-radius:12px;pointer-events:none}
     .skin-card img{height:270px;width:auto;max-width:90%;image-rendering:pixelated;filter:drop-shadow(0 12px 22px #0009)}
     .skin-label{position:absolute;bottom:22px;text-align:center;color:var(--gold2);font:700 11px "Space Grotesk";letter-spacing:2px}
-    .floating-block{position:absolute;width:58px;height:58px;border:1px solid #e6ca8b88;background:linear-gradient(135deg,#d8b56844,#5d4b2a22);box-shadow:inset -9px -9px 0 #0003;transform:rotate(12deg);animation:float 4s ease-in-out infinite}
+    .floating-block{position:absolute;width:58px;height:58px;border:1px solid #9bdcff88;background:linear-gradient(135deg,#69c9ff44,#18394a22);box-shadow:inset -9px -9px 0 #0003;transform:rotate(12deg);animation:float 4s ease-in-out infinite}
     .block-one{left:7%;top:18%}.block-two{right:7%;bottom:18%;width:43px;height:43px;animation-delay:-2s}
     .art-caption{position:absolute;bottom:0;color:var(--muted);font-size:9px;letter-spacing:3px}
-    .quote-band{padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,#111319,#17140e,#111319);text-align:center}
+    .quote-band{padding:32px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(90deg,#111319,#111a24,#111319);text-align:center}
     .quote-band p{font:600 clamp(17px,2.4vw,25px) "Space Grotesk";transition:opacity .3s,transform .3s}
     .quote-band small{display:block;margin-top:9px;color:var(--gold2);font-size:9px;letter-spacing:2px;text-transform:uppercase}
     .section{padding:100px 0}
@@ -74,12 +74,12 @@
     .stat{padding:17px;border:1px solid var(--line);border-radius:10px;background:#ffffff06}
     .stat strong{display:block;color:var(--gold2);font:700 17px "Space Grotesk";margin-bottom:5px}
     .stat small{color:var(--muted);font-size:9px;letter-spacing:1.3px}
-    .server-box{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;border:1px solid var(--gold);border-radius:10px;background:#d8b56812}
+    .server-box{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px;border:1px solid var(--gold);border-radius:10px;background:#69c9ff12}
     .server-box span{font-weight:800;color:var(--gold2);font-size:14px;overflow-wrap:anywhere}
-    .copy-btn{border:0;border-radius:6px;background:var(--gold2);color:#17130a;padding:11px 13px;font-size:10px;font-weight:900;flex-shrink:0}
+    .copy-btn{border:0;border-radius:6px;background:var(--gold2);color:#07131b;padding:11px 13px;font-size:10px;font-weight:900;flex-shrink:0}
     .copy-feedback{font-size:11px;color:var(--gold2);min-height:20px;margin-top:8px}
     .minecraft-scene{height:370px;position:relative;border:1px solid var(--gold);border-radius:16px;overflow:hidden;background:linear-gradient(#1b2937 0%,#33434b 57%,#263323 57%,#111810 100%);box-shadow:0 20px 55px #0008}
-    .moon{position:absolute;right:15%;top:12%;width:65px;height:65px;border-radius:50%;background:#eadcb8;box-shadow:0 0 45px #eadcb855}
+    .moon{position:absolute;right:15%;top:12%;width:65px;height:65px;border-radius:50%;background:#d9f2ff;box-shadow:0 0 45px #d9f2ff55}
     .mountain{position:absolute;bottom:34%;width:0;height:0;border-left:150px solid transparent;border-right:150px solid transparent;border-bottom:180px solid #354347}
     .m1{left:-45px}.m2{right:-55px;border-bottom-color:#46524b;border-left-width:180px;border-right-width:180px}
     .ground{position:absolute;bottom:0;left:0;width:100%;height:28%;background:repeating-linear-gradient(90deg,#30452c 0 44px,#263a24 44px 88px);border-top:9px solid #627b42}
@@ -99,7 +99,7 @@
     .gallery-tile:nth-child(2){background:linear-gradient(145deg,#334b63,#151a28)}.gallery-tile:nth-child(3){background:linear-gradient(145deg,#665238,#1a1713)}.gallery-tile:nth-child(4){background:linear-gradient(145deg,#314a34,#101811)}.gallery-tile:nth-child(5){background:linear-gradient(145deg,#44375f,#151321)}.gallery-tile:nth-child(6){background:linear-gradient(145deg,#34454b,#12191d)}
     .tile-icon{position:absolute;top:17px;right:19px;font-size:34px;filter:drop-shadow(0 5px 8px #000)}
     .gallery-tile h3{font:700 16px "Space Grotesk"}.gallery-tile p{color:#c3c0b7;font-size:10px;margin-top:5px}
-    .contact-section{text-align:center;background:radial-gradient(ellipse at center,#d8b56818,transparent 65%)}
+    .contact-section{text-align:center;background:radial-gradient(ellipse at center,#69c9ff18,transparent 65%)}
     .contact-section .section-lead{margin:20px auto 28px}
     .contact-actions{justify-content:center}
     footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
@@ -167,7 +167,7 @@
   </section>
   <section class="section reveal" id="socials">
     <div class="container"><div class="eyebrow">03 / RESTONS CONNECTÉS</div><h2 class="section-heading">Retrouve <span class="gold">Snowfall.</span></h2><p class="section-lead">Suis les actualités, découvre les vidéos et retrouve les dernières nouvelles du serveur.</p>
- 
+
 <div class="social-grid">
 
   <a class="social-card" href="https://www.tiktok.com/@snowfallsmp7?_r=1&_t=ZG-9C3pl9080fJ" target="_blank" rel="noopener noreferrer">
@@ -226,7 +226,3 @@
 </script>
 </body>
 </html>
-
-
-
-
